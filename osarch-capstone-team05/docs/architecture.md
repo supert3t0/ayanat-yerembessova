@@ -8,6 +8,7 @@ The environment contains:
 The Ubuntu Server will be used as the central Linux node for collecting and managing system information.
 2. Network Architecture
 Network Diagram
+
               Windows Host Machine
                  192.168.56.1
                        |
