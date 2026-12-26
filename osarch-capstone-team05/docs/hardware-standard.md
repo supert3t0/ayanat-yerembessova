@@ -1,7 +1,5 @@
 # Hardware standard - Tenge Flow
 
-## Standard
-
 | Role | Qty | PC or Laptop | processor, RAM, ROM, OS(important components) | Additional accessories |price | Vendor | Date checked |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Developers | 6 | [WW-KZ Office Computer](https://shop.kz/offer/kompyuter-ofisnyy-ww-kz-intel-core-i5-14400-512-gb-ssd-16-gb-ddr-5/) | Intel Core i5 14400, 512 GB SSD, 16 GB DDR-5, Linux | [Monitor 27" Philips](https://shop.kz/offer/monitor-27-philips-27e1n1300ae-01-black/) | 375 590 KZT + 78 590 KZT | shop.kz | 2026-12-26|
@@ -12,7 +10,7 @@
 
 **Total: 7 131 450 KZT** 
 
-## Why, per role
+# Why, per role
 
 * **Developers.** Local Docker containers, payment microservices, and test databases benefit from a 10-core Intel Core i5-14400, 16 GB DDR5 RAM, and a 512 GB SSD. Choosing pre-built office desktops (`WW-KZ`) without a pre-installed Windows license avoids unnecessary OS fees, as all 6 developer workstations run Linux (Ubuntu 24.04 LTS) with LUKS disk encryption.
 * **Analysts.** Large SQL exports, financial models, and BI dashboards require 16 GB RAM and a 512 GB SSD to prevent disk swapping. The Ninkear A15 Pro laptop provides a cost-effective Ryzen 5 platform with portable form factor and Windows 11 Home for corporate Excel and BI tools (note: upgrading to Windows 11 Pro is recommended if BitLocker and local audit policies are required).
