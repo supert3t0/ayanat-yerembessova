@@ -1,8 +1,6 @@
-<img width="1101" height="636" alt="image" src="https://github.com/user-attachments/assets/c7e08ff9-c2de-4daa-b8fd-288466a36200" /># Hardware standard - Tenge Flow
+# Hardware standard - Tenge Flow
 
 Three user roles plus the central log collector server and UPS. One model per role, so spare parts, drivers, OS images, and onboarding scripts are the same for everyone in that role.
-
-> Note: Every price below is from a real listing checked on the stated date at a Kazakhstani vendor (links/screenshots archived in `evidence/`).
 
 ## Standard
 
