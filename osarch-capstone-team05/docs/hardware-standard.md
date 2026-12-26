@@ -10,7 +10,7 @@
 | Compliance | 2 | [Computer HP OmniDesk Desktop M02-0016ci](https://shop.kz/offer/kompyuter-hp-omnidesk-desktop-m02-0016ci-e1xt1ea/) | Intel Core i5, 16 GB RAM, 512 GB SSD, Windows 11 Pro | [Keyboard Defender Line C-511](https://shop.kz/offer/klaviatura-defender-line-c-511-usb-mysh/) + [Monitor 23.8" AOC 24P1](https://shop.kz/offer/monitor-23-8-aoc-24p1-black/) | 539 990 KZT + 3 490 KZT + 66 750 KZT | shop.kz | 2026-12-26 |
 | Management | 2 | [Computer HP OmniDesk Desktop M02-0016ci](https://shop.kz/offer/kompyuter-hp-omnidesk-desktop-m02-0016ci-e1xt1ea/) | Intel Core i5, 16 GB RAM, 512 GB SSD, Windows 11 Pro | [Keyboard Defender Line C-511](https://shop.kz/offer/klaviatura-defender-line-c-511-usb-mysh/) + [Monitor 23.8" AOC 24P1](https://shop.kz/offer/monitor-23-8-aoc-24p1-black/) | 539 990 KZT + 3 490 KZT + 66 750 KZT | shop.kz | 2026-12-26 |
 
-**Total: 6 241 450 KZT** 
+**Total: 7 131 450 KZT** 
 
 ## Why, per role
 
