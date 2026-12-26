@@ -4,7 +4,7 @@ Three user roles plus the central log collector server and UPS. One model per ro
 
 ## Standard
 
-| Role | Qty | Model | processor, RAM, ROM, OS | Vendor | Date checked |
+| Role | Qty | PC or Laptop | processor, RAM, ROM, OS(important components) | price | Vendor | Date checked |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | Developers | 6 | [WW-KZ Office Computer](https://shop.kz/offer/kompyuter-ofisnyy-ww-kz-intel-core-i5-14400-512-gb-ssd-16-gb-ddr-5/) | Intel Core i5 14400, 512 GB SSD, 16 GB DDR-5, Linux | 375 590 KZT | shop.kz | 2026-12-26|
 | Analysts | 3 | [Laptop Ninkear A15 Pro](https://shop.kz/offer/noutbuk-ninkear-a15-pro-nklpa15proyf5516512/) | AMD Ryzen 5, 16 GB RAM, 512 GB SSD, Windows 11 Home | 315 990 KZT | shop.kz | 2026-12-26 |
