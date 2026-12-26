@@ -2,16 +2,15 @@
 
 ## Standard
 
-| Role | Qty | PC or Laptop | processor, RAM, ROM, OS(important components) | price | Vendor | Date checked |
+| Role | Qty | PC or Laptop | processor, RAM, ROM, OS(important components) | Additional accessories |price | Vendor | Date checked |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| Developers | 6 | [WW-KZ Office Computer](https://shop.kz/offer/kompyuter-ofisnyy-ww-kz-intel-core-i5-14400-512-gb-ssd-16-gb-ddr-5/) | Intel Core i5 14400, 512 GB SSD, 16 GB DDR-5, Linux | 375 590 KZT | shop.kz | 2026-12-26|
-| Analysts | 3 | [Laptop Ninkear A15 Pro](https://shop.kz/offer/noutbuk-ninkear-a15-pro-nklpa15proyf5516512/) | AMD Ryzen 5, 16 GB RAM, 512 GB SSD, Windows 11 Home | 315 990 KZT | shop.kz | 2026-12-26 |
-| Support | 2 | [Computer Dell OptiPlex Tower 7020 XCTO](https://shop.kz/offer/kompyuter-dell-optiplex-tower-7020-xcto-210-bldk-2/) | Intel Core i3, 8 GB RAM, 256 GB SSD, Windows 11 Pro | 439 990 KZT | shop.kz | 2026-12-26 |
-| Compliance | 2 | [Computer HP OmniDesk Desktop M02-0016ci](https://shop.kz/offer/kompyuter-hp-omnidesk-desktop-m02-0016ci-e1xt1ea/) | Intel Core i5, 16 GB RAM, 512 GB SSD, Windows 11 Pro | 539 990 KZT | shop.kz | 2026-12-26 |
-| Management | 2 | [Computer HP OmniDesk Desktop M02-0016ci](https://shop.kz/offer/kompyuter-hp-omnidesk-desktop-m02-0016ci-e1xt1ea/) | Intel Core i5, 16 GB RAM, 512 GB SSD, Windows 11 Pro | 539 990 KZT | shop.kz | 2026-12-26 |
+| Developers | 6 | [WW-KZ Office Computer](https://shop.kz/offer/kompyuter-ofisnyy-ww-kz-intel-core-i5-14400-512-gb-ssd-16-gb-ddr-5/) | Intel Core i5 14400, 512 GB SSD, 16 GB DDR-5, Linux | [Monitor 27" Philips](https://shop.kz/offer/monitor-27-philips-27e1n1300ae-01-black/) | 375 590 KZT + 78 590 KZT | shop.kz | 2026-12-26|
+| Analysts | 3 | [Laptop Ninkear A15 Pro](https://shop.kz/offer/noutbuk-ninkear-a15-pro-nklpa15proyf5516512/) | AMD Ryzen 5, 16 GB RAM, 512 GB SSD, Windows 11 Home | does not need | 315 990 KZT | shop.kz | 2026-12-26 |
+| Support | 2 | [Computer Dell OptiPlex Tower 7020 XCTO](https://shop.kz/offer/kompyuter-dell-optiplex-tower-7020-xcto-210-bldk-2/) | Intel Core i3, 8 GB RAM, 256 GB SSD, Windows 11 Pro | [Monitor 23.8" AOC 24P1](https://shop.kz/offer/monitor-23-8-aoc-24p1-black/) | 439 990 KZT + 66 750 KZT | shop.kz | 2026-12-26 |
+| Compliance | 2 | [Computer HP OmniDesk Desktop M02-0016ci](https://shop.kz/offer/kompyuter-hp-omnidesk-desktop-m02-0016ci-e1xt1ea/) | Intel Core i5, 16 GB RAM, 512 GB SSD, Windows 11 Pro | [Keyboard Defender Line C-511](https://shop.kz/offer/klaviatura-defender-line-c-511-usb-mysh/) + [Monitor 23.8" AOC 24P1](https://shop.kz/offer/monitor-23-8-aoc-24p1-black/) | 539 990 KZT + 3 490 KZT + 66 750 KZT | shop.kz | 2026-12-26 |
+| Management | 2 | [Computer HP OmniDesk Desktop M02-0016ci](https://shop.kz/offer/kompyuter-hp-omnidesk-desktop-m02-0016ci-e1xt1ea/) | Intel Core i5, 16 GB RAM, 512 GB SSD, Windows 11 Pro | [Keyboard Defender Line C-511](https://shop.kz/offer/klaviatura-defender-line-c-511-usb-mysh/) + [Monitor 23.8" AOC 24P1](https://shop.kz/offer/monitor-23-8-aoc-24p1-black/) | 539 990 KZT + 3 490 KZT + 66 750 KZT | shop.kz | 2026-12-26 |
 
-
-**Total: 6 241 450 KZT**
+**Total: 6 241 450 KZT** 
 
 ## Why, per role
 
