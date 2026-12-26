@@ -1,4 +1,4 @@
-# Hardware standard - Tenge Flow
+<img width="1101" height="636" alt="image" src="https://github.com/user-attachments/assets/c7e08ff9-c2de-4daa-b8fd-288466a36200" /># Hardware standard - Tenge Flow
 
 Three user roles plus the central log collector server and UPS. One model per role, so spare parts, drivers, OS images, and onboarding scripts are the same for everyone in that role.
 
@@ -6,13 +6,16 @@ Three user roles plus the central log collector server and UPS. One model per ro
 
 ## Standard
 
-| Role | Qty | Model | Key specs | Price KZT (each) | Vendor | Date checked |
+| Role | Qty | Model |  | processor, RAM, ROM, OS | Vendor | Date checked |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| Developers | 6 | Lenovo IdeaPad Slim 5 16AKP10 (`83HY000HRK`) | Ryzen AI 7 350, 32 GB, 1 TB NVMe SSD, Ubuntu 24.04 LTS | 544 414 | ITmag.kz | 2026-12-26 |
-| Analysts | 3 | ASUS Vivobook 15 (`X1504MA-BQ257W`) | Core 5, 16 GB, 512 GB NVMe SSD, Windows 11 Home -> Pro upgrade | 499 990 | Technodom | 2026-12-26 |
-| Support, Compliance & Management | 6 | ASUS Vivobook 15 (`X1504MA-BQ943W`) | Core i5-1334U, 8 GB, 256 GB NVMe SSD, Windows 11 Home -> Pro upgrade | 309 990 | Technodom | 2026-12-26 |
-| Log & Inventory Server | 1 | DEXP MINI ENTRY Mini PC | Intel N100, 8 GB DDR4, 256 GB NVMe SSD, Ubuntu Server 24.04 LTS | 176 890 | DNS (`dns-shop.kz`) | 2026-12-26 |
-| UPS for server | 1 | APC Back-UPS 650VA (`BV650I-GR`) | 375 W, surge protection, keeps collector online during outages | 45 990 | Technodom | 2026-12-26 |
+| Developers | 6 | [WW-KZ Office Computer](https://shop.kz/offer/kompyuter-ofisnyy-ww-kz-intel-core-i5-14400-512-gb-ssd-16-gb-ddr-5/) | Intel Core i5 14400, 512 GB SSD, 16 GB DDR-5, Linux | 375 590 KZT | shop.kz | 2026-12-26|
+| Analysts | 3 | [Laptop Ninkear A15 Pro](https://shop.kz/offer/noutbuk-ninkear-a15-pro-nklpa15proyf5516512/) | AMD Ryzen 5, 16 GB RAM, 512 GB SSD, Windows 11 Home | 315 990 KZT | shop.kz | 2026-12-26 |
+| Support | 2 | [Computer Dell OptiPlex Tower 7020 XCTO](https://shop.kz/offer/kompyuter-dell-optiplex-tower-7020-xcto-210-bldk-2/) | Intel Core i3, 8 GB RAM, 256 GB SSD, Windows 11 Pro | 439 990 KZT | shop.kz | 2026-12-26 |
+| Compliance | 2 | [Computer HP OmniDesk Desktop M02-0016ci](https://shop.kz/offer/kompyuter-hp-omnidesk-desktop-m02-0016ci-e1xt1ea/) | Intel Core i5, 16 GB RAM, 512 GB SSD, Windows 11 Pro | 539 990 KZT | shop.kz | 2026-12-26 |
+| Management | 2 | [Computer HP OmniDesk Desktop M02-0016ci](https://shop.kz/offer/kompyuter-hp-omnidesk-desktop-m02-0016ci-e1xt1ea/) | Intel Core i5, 16 GB RAM, 512 GB SSD, Windows 11 Pro | 539 990 KZT | shop.kz | 2026-12-26 |
+
+| Log & Inventory Server | 1 | DEXP MINI ENTRY Mini PC | Intel N100, 8 GB DDR4, 256 GB NVMe SSD, Ubuntu Server 24.04 LTS | 176 890 | shop.kz | 2026-12-26 |
+| UPS for server | 1 | APC Back-UPS 650VA (`BV650I-GR`) | 375 W, surge protection, keeps collector online during outages | 45 990 | shop.kz | 2026-12-26 |
 
 **Total: 6 849 274 KZT** (`6 x 544 414 + 3 x 499 990 + 6 x 309 990 + 176 890 + 45 990`). The Windows 11 Home -> Pro upgrades (needed for BitLocker and Local Security Policy auditing) are an extra license cost.
 
