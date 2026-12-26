@@ -1,7 +1,5 @@
 # Hardware standard - Tenge Flow
 
-Three user roles plus the central log collector server and UPS. One model per role, so spare parts, drivers, OS images, and onboarding scripts are the same for everyone in that role.
-
 ## Standard
 
 | Role | Qty | PC or Laptop | processor, RAM, ROM, OS(important components) | price | Vendor | Date checked |
@@ -11,6 +9,7 @@ Three user roles plus the central log collector server and UPS. One model per ro
 | Support | 2 | [Computer Dell OptiPlex Tower 7020 XCTO](https://shop.kz/offer/kompyuter-dell-optiplex-tower-7020-xcto-210-bldk-2/) | Intel Core i3, 8 GB RAM, 256 GB SSD, Windows 11 Pro | 439 990 KZT | shop.kz | 2026-12-26 |
 | Compliance | 2 | [Computer HP OmniDesk Desktop M02-0016ci](https://shop.kz/offer/kompyuter-hp-omnidesk-desktop-m02-0016ci-e1xt1ea/) | Intel Core i5, 16 GB RAM, 512 GB SSD, Windows 11 Pro | 539 990 KZT | shop.kz | 2026-12-26 |
 | Management | 2 | [Computer HP OmniDesk Desktop M02-0016ci](https://shop.kz/offer/kompyuter-hp-omnidesk-desktop-m02-0016ci-e1xt1ea/) | Intel Core i5, 16 GB RAM, 512 GB SSD, Windows 11 Pro | 539 990 KZT | shop.kz | 2026-12-26 |
+
 
 **Total: 6 241 450 KZT**
 
